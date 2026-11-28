@@ -5,7 +5,7 @@ date: 2026-11-03
 ---
 ---
 ---
-*Anche la puntata 48 di ☞[Le Mille e una Novella](https://miry1919.github.io/hugosite/podcast/le-mille-e-una-novella-5/) appena pubblicata sa di te, Alessandra mia. Buon ascolto e buona serata amore mio. Sono le 21:23 è tardi lo so, vado a mangiare adesso, anche se ti ho mangiata già tutta di bacini come al solito.*
+*Anche la puntata 48 di ☞[Le Mille e una Novella ](https://miry1919.github.io/hugosite/podcast/le-mille-e-una-novella-5/)appena pubblicata sa di te, Alessandra mia. Buon ascolto di "Sono diavoli travestiti da angeli" e buona serata, amore mio. Sono le 21:23 è tardi lo so, vado a mangiare adesso, anche se ti ho mangiata già tutta di bacini come al solito.*
 
 *<span style="color:red">— 28 novembre 2026*</span>
 
