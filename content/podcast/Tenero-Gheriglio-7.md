@@ -34,7 +34,19 @@ Nella pagina attuale trovi la stagione 7, invece per le altre stagioni segui i l
 
 
 ---
-* Puntata #192 (17•11•2026) <span style="color:orange">⚡️ New!</span>
+
+* Puntata #193 (5•12•2026) <span style="color:orange">⚡️ New!</span>
+
+    ☞[Ho svaligiato la Feltrinelli e qualche altra casa editrice](https://spotifycreators-web.app.link/e/cVCA9oQXC8b)       
+    {{< youtube  3_nz7u4i4-A >}}     
+  La puntata 193 è finalmente un VideoPodcast, il numero 23. Vi mostro alcuni acquisti del Black Friday, Apple Pencil USB-C, custodia MOFT 14", spacchettando insieme l'HomePod mini 2 (RED), e raccontandovi della resurrezione del mio vecchio HomePod mini. Vi parlo del giro al Nintendo Pop-Up Store, della vicenda del cinturino Loop in maglia milanese in titanio, e ancora una volta dell'iPhone Duo, della custodia Folio con supporto, e di come maneggiarlo e impugnarlo correttamente, facendovi anche vedere l'emulatore Delta, coi giochi del Nintendo DS, Nintendogs e gli altri che hanno segnato la mia infanzia/adolescenza. Passo al nuoto, con medaglie speciali e importanti trofei del recente del passato, informandovi delle prossime gare in programma. Infine vi mostro lo zaino e la cuffia della nuova squadra, tutti i gadget dell'evento Arena, e poi come sempre i videogiochi, i libri, i miei viaggi.
+
+     • [Video YouTube Gara](https://youtu.be/KiAxUUQTvWg?is=gF-3qANHnePAk9_M)
+
+     • [Post Instagram Nintendo Pop-Up Store](https://www.instagram.com/p/DgfcsIPCLY-/?cnvx=MWFhcncxZHh0NW1qNw==)
+ 
+---
+* Puntata #192 (17•11•2026)
 
     ☞[Ci giocano sulla paura della gente](https://creators.spotify.com/pod/profile/miriana-novella7/episodes/192--Ci-giocano-sulla-paura-della-gente-e3sil8i)
         
