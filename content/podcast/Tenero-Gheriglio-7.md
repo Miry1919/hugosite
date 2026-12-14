@@ -38,7 +38,7 @@ Nella pagina attuale trovi la stagione 7, invece per le altre stagioni segui i l
        
      ☞[Questa puntata ve l’ho detto che è speciale](https://spotifycreators-web.app.link/e/RUkh5dRWR8b)
 
-     La puntata 194 vi parla di felicità e di dolore dal profondo del cuore, e per questo è una puntata molto molto speciale. Vi aggiorna sulla vita, sulle gare di nuoto, su “Kirby and the World Beyond” in uscita il 4 marzo, insieme ai Joy-Con rosa bellissimi che ho preordinato. 
+     La puntata 194 vi parla col cuore della felicità che proviene dal dolore, e per questo è una puntata molto molto speciale. Vi aggiorna sulla vita, sulle gare di nuoto, su “Kirby and the World Beyond” in uscita il 4 marzo, insieme ai Joy-Con rosa bellissimi che ho preordinato.
 
      • [Post Instagram Campionati Italiani Napoli](https://www.instagram.com/p/DgxsZPrRIM0/)
 
