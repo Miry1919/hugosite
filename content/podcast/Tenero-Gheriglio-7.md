@@ -40,7 +40,7 @@ Nella pagina attuale trovi la stagione 7, invece per le altre stagioni segui i l
 
      La puntata 194 vi parla col cuore della felicità che proviene dal dolore, e per questo è una puntata molto molto speciale. Vi aggiorna sulla vita, sulle gare di nuoto, su “Kirby and the World Beyond” in uscita il 4 marzo, insieme ai Joy-Con rosa bellissimi che ho preordinato.
 
-     • [Post Instagram Campionati Italiani Napoli](https://www.instagram.com/p/DgxsZPrRIM0/)
+     • [Post Instagram Campionati Italiani a Napoli](https://www.instagram.com/p/DgxsZPrRIM0/)
 
      • [Joy-Con di Kirby per Nintendo Switch 2](https://www.amazon.it/dp/B0HTFTZDX7?ref=ppx_yo2ov_dt_b_fed_asin_title)
 
