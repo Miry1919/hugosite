@@ -34,7 +34,14 @@ Nella pagina attuale trovi la stagione 7, invece per le altre stagioni segui i l
 
 
 ---
-* Puntata #194 (14•12•2026) <span style="color:orange">⚡️ New!</span>
+* Puntata #195 (23•12•2026) <span style="color:orange">⚡️ New!</span>
+       
+     ☞[Ho 22,2 anni](https://spotifycreators-web.app.link/e/qISNNYEV68b)
+
+     La puntata 195 è una tipica puntata di Tenero Gheriglio, parla dei miei dispositivi Apple e i 120 Hz, Studio Display XDR, iPhone Duo, iPhone 17, iOS 27.3: Reachability, Close to Lock, Face Unlock, Vertical Safari Tabs (modalità scura adattiva), Health Age. Scopre assieme a voi, nel dettaglio, le motivazioni della mia rinnovata età “della salute” che mi toglie ben 7,3 anni (grazie Apple Watch!). Parla dell’underwater rugby, di gare, medaglie, e pinne. Ci risentiamo il 4 gennaio 2027.
+
+---
+* Puntata #194 (14•12•2026)
        
      ☞[Questa puntata ve l’ho detto che è speciale](https://spotifycreators-web.app.link/e/RUkh5dRWR8b)
 
